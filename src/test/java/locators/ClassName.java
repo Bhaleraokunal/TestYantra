@@ -1,0 +1,18 @@
+package locators;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
+
+public class ClassName {
+	
+	public static void main(String[] args) {
+		WebDriver driver = new ChromeDriver() ;
+		driver.manage().window().maximize();
+		driver.get("https://demowebshop.tricentis.com/");
+		
+		//locating an element using the className
+		
+		driver.findElement(By.className("button-1 search-box-button")).click();
+	}
+}
